@@ -26,13 +26,18 @@ This folder contains your game sounds. *Sound files must be **'.wav' files***.<b
 `sfx` **cannot** contain subfolders at the moment.
 
 ## config.json | (json file)
-This file contains user informations. *However it has **no use** for now*.<br>
-It should contain just two braces:
+This file contains user informations.<br>
+It must contain a string array, 'keys'.<br>
+Example:
 ```
 {
-
+    "keys": [
+        "W", "A", "S", "D"
+    ]
 }
 ```
+
+The order of the keys gives them an **id**. In this case, [`key(1)`](Lua-Script#keyid) will refer to the key *A*.
 
 ## atlas.png | (128x128 image)
 This png file is used as *sprite atlas* by the console.<br>
