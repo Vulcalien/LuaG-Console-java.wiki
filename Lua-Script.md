@@ -12,7 +12,7 @@ It **must** contain 2 functions:
 `init()` is called before the game starts, while `tick()` is called while the game is running.
 
 The simplest LuaG '*game*' is:<br>
-```
+```lua
 function init() end
 function tick() end
 ```
@@ -64,7 +64,7 @@ Plays a sound contained in the 'sfx' folder.
 Prints an error message if the sound does not exist.
 
 For example this will play '*test.wav*':
-```
+```lua
 sfx("test")
 ```
 
