@@ -29,7 +29,7 @@ This folder contains your game sounds. *Sound files must be **'.wav' files***.<b
 This file contains user informations.<br>
 It must contain a string array, 'keys'.<br>
 Example:
-```
+```json
 {
     "keys": [
         "W", "A", "S", "D"
