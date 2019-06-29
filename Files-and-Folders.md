@@ -1,4 +1,4 @@
-# LuaG Console - Files and Folders
+# LuaG Console (0.4.0) - Files and Folders
 
 There are some files that the user must have to make the console work.
 
