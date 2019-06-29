@@ -1,4 +1,4 @@
-# LuaG Console - Lua Script
+# LuaG Console (0.4.0) - Lua Script
 LuaG uses [lua](https://www.lua.org/) scripts.<br>
 All the script files must be put in the folder [`/console-userdata/script`](Files-and-Folders#console-userdata--folder) and there must be at least one file: `main.lua`.<br>
 In your script files, you can use a set of **variables** and **functions** of the console library.
