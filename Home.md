@@ -1,7 +1,7 @@
 # LuaG Console (0.4.0) - Home
 
 ## How do I install luaG Console?
-If you just want to make a game then you can [download a release](https://github.com/Vulcalien/LuaG-Console/releases), but you can also clone the repository inside your Java IDE and compile the console.<br>
+If you just want to make a game then you can [download a release](https://github.com/Vulcalien/LuaG-Console/wiki/Download), but you can also clone the repository inside your Java IDE and compile the console.<br>
 (Note that if you clone the repository, `console-userdata` will contain my test game)
 
 ## How can I make a Game?
