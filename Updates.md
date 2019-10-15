@@ -2,8 +2,8 @@
 
 ## 0.6.0
 Sprite Editor  
-New GUI for integrated editor
-Cartridge files
+New GUI for integrated editor  
+Cartridge files  
 Log System
 <details>
 <summary>Other changes</summary>
