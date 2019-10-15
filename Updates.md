@@ -1,5 +1,30 @@
 # LuaG Console - Updates
 
+## 0.6.0
+Sprite Editor  
+New GUI for integrated editor
+Cartridge files
+Log System
+<details>
+<summary>Other changes</summary>
+
+- Sounds can now be inside a subfolder of 'sfx'
+- Cmd has now 'ctrl+backspace' to delete a word
+- New commands: 'mode', 'files' and 'setup'
+</details>
+
+<details>
+<summary>Bug Fixes</summary>
+
+- 'maprender' rendering too many tiles
+</details>
+
+
+
+***
+
+
+
 ## 0.5.0
 API changes:
 - sound: added sfx_play, sfx_loop and sfx_stop
