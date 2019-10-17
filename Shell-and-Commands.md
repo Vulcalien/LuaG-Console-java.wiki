@@ -1,6 +1,6 @@
 # LuaG Console - Lua Script - 0.6.0
 
-LuaG uses an integrated shell to make everything: to run the game, to open the editor, to setup blank game files etc...  
+LuaG uses an integrated shell to make everything: run the game, open the editor, setup blank game files etc...  
 The shell works with `commands` and their `arguments`.  
 To get a list of the commands, type `help`.
 
