@@ -23,14 +23,14 @@ This will do nothing, but the console will run it without problems.
 # Console Lua Library
 
 ## Variables
-| Name      | Description                 |
-| --------- | --------------------------- |
-| scr_w     | width of screen             |
-| scr_h     | height of screen            |
-| font_w    | width of font's characters* |
-| font_h    | height of font's characters |
-| map_w     | width of game map           |
-| map_h     | height of game map          |
+| Name   | Description                 |
+| ------ | --------------------------- |
+| scr_w  | width of screen             |
+| scr_h  | height of screen            |
+| font_w | width of font's characters  |
+| font_h | height of font's characters |
+| map_w  | width of game map           |
+| map_h  | height of game map          |
 
 ## Functions
 
