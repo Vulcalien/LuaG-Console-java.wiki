@@ -1,4 +1,24 @@
+
 # LuaG Console - Updates
+
+## 0.6.1
+New GUI for map editor  
+Shell's command history
+<details>
+<summary>Other changes</summary>
+
+- Paths are now relative to jar file
+- '.cartridge-info' file inside cartridge
+- Updated shell's rendering
+</details>
+
+<details>
+<summary>Bug Fixes</summary>
+
+- Sprite Editor's color palette not selecting the correct color
+- Editor saves many time even if clicked once
+</details>
+
 
 ## 0.6.0
 Sprite Editor  
