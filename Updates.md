@@ -1,5 +1,17 @@
-
 # LuaG Console - Updates
+
+## 0.6.2
+Restart game in dev mode (using F7)  
+Game interface can now have many versions: more retrocompatibility
+<details>
+<summary>Bug Fixes</summary>
+
+- console's root path cannot contain spaces
+- run <cartridge name> does not work when console is not opened inside its folder
+- 'pack' command error message: console-userdata not found prints all the path
+- when writing more lines on the shell bottom, characters are hidden
+</details>
+
 
 ## 0.6.1
 New GUI for map editor  
