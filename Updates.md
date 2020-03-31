@@ -2,7 +2,7 @@
 
 ## 0.6.2
 Restart game in dev mode (using F7)  
-Game interface can now have many versions: more retrocompatibility
+Game interface can now have many versions: more backward compatibility
 <details>
 <summary>Bug Fixes</summary>
 
