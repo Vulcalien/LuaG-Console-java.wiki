@@ -1,8 +1,18 @@
 # LuaG Console - Updates
 
+## 0.6.3
+- **Resize and full-screen**: the console can now be resized or set to full-screen (using `F11`)
+- **`log` command**: it opens console's log file in the default text editor
+- **Movable cursor in shell**: the shell's cursor can now be moved
+- Default *lua* library is not fully loaded anymore for security (a full list on bottom);  
+  `require` is also disabled; use `loadscript` instead
+
+[**changelog**](https://github.com/Vulcalien/LuaG-Console-doc/blob/changelogs/0.6.3.md)
+
+
 ## 0.6.2
-Restart game in dev mode (using F7)  
-Game interface can now have many versions: more backward compatibility
+- Restart game in dev mode (using F7)  
+- Game interface can now have many versions: more backward compatibility
 <details>
 <summary>Bug Fixes</summary>
 
@@ -14,8 +24,8 @@ Game interface can now have many versions: more backward compatibility
 
 
 ## 0.6.1
-New GUI for map editor  
-Shell's command history
+- New GUI for map editor  
+- Shell's command history
 <details>
 <summary>Other changes</summary>
 
@@ -33,10 +43,10 @@ Shell's command history
 
 
 ## 0.6.0
-Sprite Editor  
-New GUI for integrated editor  
-Cartridge files  
-Log System
+- Sprite Editor  
+- New GUI for integrated editor  
+- Cartridge files  
+- Log System
 <details>
 <summary>Other changes</summary>
 
@@ -88,8 +98,8 @@ Now there is 'Dev Mode' and 'User Mode'.
 
 
 ## 0.4.1
-Added Death Panels.  
-Updated Font.
+- Added Death Panels.  
+- Updated Font.
 
 
 ## 0.4.0
